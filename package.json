@@ -1,0 +1,14 @@
+{
+  "name": "lsr-keys",
+  "description": "LSR Keys server",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "4.177.0" },
+  "cloudflare": {
+    "bindings": {
+      "SIGN_KEY": { "description": "Open LSR Owner Tool, click **2. Copy server key** and paste it here. Delete the example text first." },
+      "ADMIN_KEY": { "description": "Make up your own password, 10 letters or more. You sign in to your page with it. Delete the example text first." },
+      "DB": { "description": "Your buyers and keymaps are kept here. Leave it as it is." }
+    }
+  }
+}
